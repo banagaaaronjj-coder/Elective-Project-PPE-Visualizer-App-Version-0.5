@@ -1,0 +1,28 @@
+{
+ "jason": {
+  "pw": "1fce99d3cb189e59af59319cc98ea71001d5ac49fb65c3167c741beabe3d0545",
+  "salt": "456ebe22c8baa3ab",
+  "id": "02086",
+  "name": "jason",
+  "branch": "Main",
+  "age": "",
+  "address": "",
+  "gender": "Male",
+  "birthdate": "",
+  "contact": "",
+  "email": "",
+  "set": {
+   "dark": true,
+   "lang": "English",
+   "accent": 0,
+   "font": 12,
+   "req": {
+    "helmet": true,
+    "vest": true,
+    "goggles": true,
+    "mask": true,
+    "gloves": true
+   }
+  }
+ }
+}
